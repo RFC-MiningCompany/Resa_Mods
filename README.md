@@ -7,7 +7,7 @@
 Before you begin modding you will need to download and install the following required programs:
 - Unreal Editor v4.26.2
 - Microsoft Visual Studio 2019
-- [Hydroneer Modding Toolchain](https://github.com/ResaloliPT/HydroModTool) by ResaloliPT, for easy mod pak'ing.
+- [Hydroneer Modding Toolchain](https://github.com/ResaloliPT/HydroModTool/releases/tag/3.0.1) by ResaloliPT, for easy mod pak'ing.
 - (Optional) [UEViewer (aka "umodel")](https://www.gildor.org/en/projects/umodel#files) by Gildor, for extracting assets.
 - (Optional) [Asset Editor](https://github.com/kaiheilos/Utilities) by KaiHeilos, or a similar program capable of viewing uasset files.
 - (Optional) [UAssetGUI](https://github.com/atenfyr/UAssetGUI/releases) by atenfyr, or a similar program capable of viewing uasset files.
@@ -18,7 +18,7 @@ Multiple asset viewers are recommended. Where one fails another may work.
 
 The [Master](https://github.com/RFC-MiningCompany/HydroneerTemplate/tree/master) branch contains the basic template with the smallest overall file size. ResaloliPT has packed this one with the core functionality and none of the fluff. The missing items are not critical and those you need can be pulled in or created on an as needed basis for your mod. If you're not planning to work with lots of in game meshes and textures, this is the template you want.
 
-The [Full Template](https://github.com/RFC-MiningCompany/HydroneerTemplate/tree/fullTemplate) contains nearly everything. Meshes, textures, materials, plus everything in the Master branch. It has a **very** large overall file size, but allows you to work with items in the viewport as they appear in the game with no additional work on your part. This is incredibly useful for working with retail items, and it looks awesome.  (And, please, thank F4t4l for this one) (Seriously, thank him, like, at least four times. This was a huge task, and Cheebsta made him do it twice.)
+The [Full Template](https://github.com/RFC-MiningCompany/HydroneerTemplate/tree/fullTemplat) contains nearly everything. Meshes, textures, materials, plus everything in the Master branch. It has a **very** large overall file size, but allows you to work with items in the viewport as they appear in the game with no additional work on your part. This is incredibly useful for working with retail items, and it looks awesome.  (And, please, thank F4t4l for this one) (Seriously, thank him, like, at least four times. This was a huge task, and Cheebsta made him do it twice.)
 
 While this is downloading, proceed to Step 2.
 
@@ -42,6 +42,8 @@ Proceed to details:<br>
 
 Select Install Option:<br>
 <img src="Extras/Images/ConfigInstall.jpg" /><br>
+
+<b>NOTE</b>: You may need to untick the box for Incredibuild before proceeding with the installation, or return to this step if your Output Log during "Cook Content For Windows" hangs near an Incredibuild message. The cause of this issue is currently unknown, not all users are affected.
 
 ## Step 3: Building the C++
 
@@ -71,6 +73,9 @@ The simplest of mods, such as texture replacements, just need files with the cor
  - *ModType* does not need to be changed.
 
 Once your hook is created, if you have not already, create a "Mods" folder in the main Content directory of your project. In the "Mods" folder make another folder for your mod. Here is where you will want to keep all of your files, using your hook as their way into the game.
+
+A very basic example mod that spawns a cube in a store can be found inside the Mods folder. A hook inside HML/Hooks is also included. These can also be pak'd from a cooked project to test your installation. 
+
 
 ## Step 6: Testing your Mod
 Using the [Hydroneer Modding Toolchain](https://github.com/ResaloliPT/HydroModTool) by ResaloliPT greatly simplifies the mod testing and preparation process.
