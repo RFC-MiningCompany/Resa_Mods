@@ -1,6 +1,6 @@
 ﻿/**
  * Name: Hydroneer
- * Version: 2.0.2
+ * Version: 2.0.6
  */
 
 #include "pch.h"
@@ -41268,7 +41268,7 @@ namespace CG
 	void UGameViewportClient::PostRender(UCanvas* canvas)
 	{
 		// return nullptr;
-		return GetVFunction<void(*)(UGameViewportClient*, UCanvas*)>(this, 58)(this, canvas);
+		return GetVFunction<void(*)(UGameViewportClient*, UCanvas*)>(this, 0x87)(this, canvas);
 	}
 
 	/**
