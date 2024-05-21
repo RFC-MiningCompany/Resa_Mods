@@ -10,8 +10,12 @@
 /**
  * 
  */
-UCLASS()
-class EASYMULTISAVE_API UEMSPersistentSaveGame : public USaveGame
-{
+UCLASS(Blueprintable)
+class EASYMULTISAVE_API UEMSPersistentSaveGame : public USaveGame {
 	GENERATED_BODY()
+public:
+	UPROPERTY(BlueprintReadWrite, EditAnywhere, SaveGame, meta=(AllowPrivateAccess=true))
+	FSaveSlotInfo SlotInfo;
+    
+	UEMSPersistentSaveGame();
 };
